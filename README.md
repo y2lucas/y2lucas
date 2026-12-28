@@ -6,7 +6,7 @@
 
   <p align="center">
     <a href="https://skillicons.dev">
-      <img src="https://skillicons.dev/icons?i=ts,react,nodejs,git,css" />
+      <img src="https://skillicons.dev/icons?i=ts,react,nodejs,git,css,html,js,java,ruby" />
     </a>
   </p>
 
